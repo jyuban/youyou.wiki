@@ -15,6 +15,9 @@ In the second challenging mode, users will start quiz which covers the recent le
 
 # Technical
 ## External Services
+Social media login
+Share url into social media(Wechat&weixin)
+Ranking
 
 ## Screens
 
