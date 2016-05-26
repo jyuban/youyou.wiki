@@ -50,7 +50,42 @@ Start quiz button
 
 Special quiz button
 
-### Configuration Screen
+#### Configuration Screen
+
+It includes the following features:
+
+1. Registration
+
+Tell non-register users to sign up to get internal currency. 
+
+After registered, display the user's social icon and name.
+
+
+2. Statistics (Player's efforts and rewards)
+
+A cumulative chart to show how many words player got right answers everyday
+
+A cumulative chart to show how many words player got wrong answers everyday
+
+
+3. Payment
+
+Products list and buy button
+
+Give author a reward button -> Rewards list and implement reward button
+
+
+4.  Options
+
+Configuration of effect sound, music, etc
+
+
+5. Contact Me
+
+A window to get users' feedback
+
+
+6. Comment this app on App Store (Text)
 
 
 ### Secondary Layer
