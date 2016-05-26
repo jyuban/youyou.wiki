@@ -83,7 +83,32 @@ It includes the following features:
 6. Comment this app on App Store (Text)
 
 
+
 ### Secondary Layer
+
+#### Learning Screen
+
+At first, show word and sentences only and a text to instruct users to remind of its pronunciation and its meanings.
+
+After tapping the screen, users will see the word's Chinese and Japanese explanation, the sentences' translation and listen to its pronunciation.
+
+Then display a remembered button and an unconfident button.
+
+If unconfident button is selected, the word will be displayed after other words are displayed. 
+
+After all the words are learned, the start quiz button will be displayed on the screen.
+
+
+#### Quiz Screen
+
+Show the word as a title and then four options on the below. Players will select one answer.
+
+After player selected one, it comes the next word quiz.
+
+If time passed five seconds, the × mark will come out and turns into the next word quiz.
+ 
+After the quiz is finished, the result screen pops up.
+
 
 #### Result Screen
 
