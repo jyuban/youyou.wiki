@@ -21,6 +21,45 @@ Ranking
 
 ## Screens
 
+### First Layer
+
+#### Road map screen
+
+On the left side. Player can swipe right to enter this screen.
+There is a road map extending forward. The user will drive a nice Japanese-style car and move to the challenge place.
+Those places are divided by well-known Japanese cities, sightseeings, etc. When the user achieves the goal, the place will be covered by a stamp. Otherwise it will display the user's result as "9/10".
+There is also a back button so player can choose another journey.
+
+
+#### Start Screen
+
+This is the main navigation screen. When player start the app, it will be displayed first. It includes these features:
+Player Status
+Start learning button
+Start quiz button
+
+
+### Configuration Screen
+
+
+### Secondary Layer
+
+#### Result Screen
+
+When player clear one quiz, the quiz result popup will show. In this popup, it includes the following features:
+1. Player's accuracy
+2. cartoony character to reflect the motion. Show smile face if the accuracy is 100%, else show a crying face.
+3. Player's velocity of answering
+4. For registered players, player velocity Rank among his/her friends
+   For non-register players, show a text to tell that after registration, he/she can see his/her rank among friends. 
+5. For registered players, show share your result button
+   For non-register players, show a button to login with Weixin
+6. Back to learn button
+7. If failing the quiz, show retry quiz button. 
+   If winning the quiz, show continue next quiz button. 
+8. Back to main menu button
+
+
 ## View/View Controllers/Classes
 
 ## Data Models
