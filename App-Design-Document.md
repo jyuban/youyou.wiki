@@ -27,7 +27,7 @@ Ranking
 
 ### First Layer
 
-#### Road map screen
+#### Road Map Screen
 
 On the left side. Player can swipe right to enter this screen.
 
@@ -135,6 +135,14 @@ When player clear one quiz, the quiz result popup will show. In this popup, it i
    If winning the quiz, show continue next quiz button. 
 
 8. Back to main menu button
+
+
+#### Book List Screen
+
+Books list includes test-oriented books such as N5~N1, and extended topics books on traveling, sports, animations, dramas, etc.
+
+After tap one book, it will switch into Road Map Screen.
+
 
 
 ## View/View Controllers/Classes
