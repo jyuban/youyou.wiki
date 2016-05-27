@@ -158,6 +158,22 @@ After tap one book, it will switch into Road Map Screen.
 
 ## View/View Controllers/Classes
 
+MainViewController
+RoadMapViewController
+ContentViewController
+OptionViewController
+
 ## Data Models
+
+WordTank
+
+id, Spell, ChineseDefinition, JapaneseDefinition, EnglishDefinition
+
+PlayerProfile
+
+PlayerRank?
+
+
+
 
 # MVP Milestones
